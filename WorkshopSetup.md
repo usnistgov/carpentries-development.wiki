@@ -26,14 +26,7 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
           * If necessary, request to join [SoftwareCarpentryInstructors](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) via the team page
       - Contact devops@nist.gov with any questions or concerns.
       - Per NIST policy, you must do your work in your repository's `nist-pages` branch (not in `gh-pages`) . 
-          * After you import the repository, clone a local working copy and execute the following commands to rename the primary branch:
-            ```
-            git branch --move gh-pages nist-pages 
-            git push origin nist-pages
-            git branch --set-upstream-to=origin/nist-pages
-            ```
-          * In the GitHub interface, select the Settings tab, then Branches, and select `nist-pages` as the Default branch. A warning should appear. Accept this. Note: This is different from selecting the `nist-pages` branch in the Code view.
-          * Delete the `gh-pages` branch in the GitHub repository by executing the command `git push origin :gh-pages` 
+          * In the GitHub interface, select the Settings tab, then Branches, and click the pencil to edit the name of the default branch from `gh-pages` to `nist-pages`. A warning should appear. Accept this. **Note:** This is different from selecting the `nist-pages` branch in the Code view.
       - Edit the _config.yml file to replace the magic fields in `repository: <USERNAME>/<PROJECT>` with literals, e.g., `repository: usnistgov/YYYY-MM-DD-nist`
       - Push the content to the https://pages.nist.gov server by following the instructions at https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov .
 
