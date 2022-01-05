@@ -36,7 +36,11 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
 
       - Obtain permission from your OU Information Coordinator to host a web page
 
-4. Registration is currently setup using Commerce Learning Center
+4. Registration 
+
+   Use a google form ???
+
+   **Note:** Historically registration was setup using Commerce Learning Center, but it's probably too much bureaucracy and too little utility.
 
    Go to the ServiceNow portal https://nist.service-now.com/self_service/, click the Human Resources under Services button, click the Add NIST training to CLC link and complete the form and submit. If needed, you can attach documents via the paper clip at the top right. Help is available from [Carolyn Holmes](mailto:carolyn.holmes@nist.gov) or [Gabrielle Sun](mailto:gabrielle.sun@nist.gov).
 
