@@ -22,7 +22,7 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
    The following deviations from the template instructions must be made:
 
    * When importing the workshop-template repository, set the owner to the `usnistgov` organization on github. Choose a name for the repository of the form `YYYY-MM-DD-nist`, e.g., `2015-07-23-nist`.
-      - Add the [SoftwareCarpentryInstructors team](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) (under the `usnistgov` organization) to the repository via Settings > Collaborators & teams
+      - Add the [SoftwareCarpentryInstructors team](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) (under the `usnistgov` organization) to the repository via Settings > Manage access
           * If necessary, request to join [SoftwareCarpentryInstructors](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) via the team page
       - Contact devops@nist.gov with any questions or concerns.
       - Per NIST policy, you must do your work in your repository's `nist-pages` branch (not in `gh-pages`) . 
