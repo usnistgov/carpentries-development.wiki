@@ -1,0 +1,3 @@
+- Copy [`Registration for '???' tutorial - template`](https://docs.google.com/forms/d/15DVjsT2Wh-1d08dl9gz5FoiDSCwIZg56mMnEI-2p1Mk/edit).
+- Edit dates, times, and content as appropriate
+- "Send" a link to the registration form to the Workshop webpage
