@@ -1,3 +1,3 @@
 Welcome to the carpentries-development wiki!
 
-- Workshop Setup
+- [[Workshop Setup|WorkshopSetup]]
