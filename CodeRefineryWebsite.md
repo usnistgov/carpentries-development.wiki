@@ -28,7 +28,13 @@ The following deviations from the template instructions must be made:
   - Edit `registration_link =` to point to the registration page you are using.
   - Change `source_url =` to point to your GitHub repository.
   - When appropriate, uncomment `registration_is_open = true`.
-
+* Edit the `content/_index.md` file:
+  - Remove "* Registration will open soon." `<div>` block; it's weirdly redundant to the registration button.
+  - Remove discussion about being an exercise leader (unless you want to figure out how to incorporate this in your class).
+  - Edit schedule topics, times, time-zones, ...
+  - Edit contact info
+* Edit the `content/audience.md` file:
+  - Remove discussion of teams and exercise leaders (unless you want to figure out how to incorporate this in your class).
 * Push the content to the https://pages.nist.gov server by following the instructions at https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov.
 
   **Note:** NIST templates are forthcoming and may conflict with the SoftwareCarpentry templates.
