@@ -22,9 +22,9 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
    - Obtain permission from your OU Information Coordinator to host a web page
 
    - Follow specific instructions for the type of workshop you are hosting:
-       * [[Software Carpentry|SoftwareCarpentryWebsite]]
-       * [[Data Carpentry|DataCarpentryWebsite]]
-       * [[CodeRefinery|CodeRefineryWebsite]]
+       * [[Software Carpentry|Website-SoftwareCarpentry]]
+       * [[Data Carpentry|Website-DataCarpentry]]
+       * [[CodeRefinery|Website-CodeRefinery]]
 
 4. Registration 
 
