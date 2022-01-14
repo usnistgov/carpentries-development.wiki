@@ -15,13 +15,16 @@ The following deviations from the template instructions must be made:
 * Enable [Zola](https://www.getzola.org/) static site processing by navigating to Settings > Actions and enabling "Allow all actions". **note:** You will need to contact devops@nist.gov to have GitHub Actions enabled for your repository.
   - In `.github/workflows/build.yml`, change `TARGET_BRANCH: "gh-pages"` to `TARGET_BRANCH: "nist-pages"`.
 * Edit the `config.toml` file:
-  - Set the `title =` appropriately
-  - Change `baseurl =` to point to your GitHub repository
+  - Set the `title =` appropriately.
+  - Change `baseurl =` to point to your GitHub repository.
+  - Change `source_url =` to point to your GitHub repository.
   - Under `navigation =`, either comment out or delete
       * `{ name = "How to join", path = "join/" },`
       * `{ name = "Volunteer", path = "volunteer/" }`
 
       Alternatively, customize the linked pages, as they pertain more to the CodeRefinery organization in Scandinavia.
+  - Edit `registration_link =` to point to the registration page you are using.
+  - When appropriate, uncomment `registration_is_open = true`.
 
 * Push the content to the https://pages.nist.gov server by following the instructions at https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov.
 
