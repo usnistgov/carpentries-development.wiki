@@ -1,3 +1,5 @@
+![Software Carpentry](http://software-carpentry.org/img/software-carpentry-banner.png)
+
 Set up the workshop repository based on https://github.com/swcarpentry/workshop-template.
 
 The following deviations from the template instructions must be made:
