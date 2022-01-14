@@ -13,7 +13,10 @@ The following deviations from the template instructions must be made:
 * Per NIST policy, you must do your work in your repository's `nist-pages` branch (not in `gh-pages`) . 
   - In the GitHub interface, navigate to the `branches` page (Code > main > View all branches) and click the pencil to edit the name of the `gh-pages` branch to `nist-pages`. Leave `main` as the default branch. **Note:** This is different from selecting the `nist-pages` branch in the Code view.
 * Enable [Zola](https://www.getzola.org/) static site processing by navigating to Settings > Actions and enabling "Allow all actions". **note:** You will need to contact devops@nist.gov to have GitHub Actions enabled for your repository.
-  - In `.github/workflows/build.yml`, change `TARGET_BRANCH: "gh-pages"` to `TARGET_BRANCH: "nist-pages"`.
+  - In `.github/workflows/build.yml`,
+    * change `TARGET_BRANCH: "gh-pages"` to `TARGET_BRANCH: "nist-pages"`
+    * change `- name: Deploy to gh-pages` to `- name: Deploy to nist-pages`
+    * add `publish_branch: nist-pages  # default: gh-pages` after `force_orphan: true`.
 * Edit the `config.toml` file:
   - Change `baseurl =` to point to your GitHub repository.
   - Set the `title =` appropriately.
