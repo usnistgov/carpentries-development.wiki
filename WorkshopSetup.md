@@ -17,24 +17,13 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
 
    novice/advanced tracks mean three or four instructors minimum
 
-3. Set up the workshop repository based on https://github.com/swcarpentry/workshop-template
+3. Set up the workshop web page:
 
-   The following deviations from the template instructions must be made:
+   - Obtain permission from your OU Information Coordinator to host a web page
 
-   * When importing the workshop-template repository, set the owner to the `usnistgov` organization on github. Choose a name for the repository of the form `YYYY-MM-DD-nist`, e.g., `2015-07-23-nist`.
-      - Add the [SoftwareCarpentryInstructors team](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) (under the `usnistgov` organization) to the repository via Settings > Manage access
-          * If necessary, request to join [SoftwareCarpentryInstructors](https://github.com/orgs/usnistgov/teams/softwarecarpentryinstructors) via the team page
-      - Contact devops@nist.gov with any questions or concerns.
-      - Per NIST policy, you must do your work in your repository's `nist-pages` branch (not in `gh-pages`) . 
-          * In the GitHub interface, select the Settings tab, then Branches, and click the pencil to edit the name of the default branch from `gh-pages` to `nist-pages`. A warning should appear. Accept this. **Note:** This is different from selecting the `nist-pages` branch in the Code view.
-      - Edit the _config.yml file to replace the magic fields in `repository: <USERNAME>/<PROJECT>` with literals, e.g., `repository: usnistgov/YYYY-MM-DD-nist`
-      - Push the content to the https://pages.nist.gov server by following the instructions at https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov .
-
-        **Note:** NIST templates are forthcoming and may conflict with the SoftwareCarpentry templates.
-
-        Your workshop webpage should appear at `https://pages.nist.gov/YYYY-MM-DD-nist`
-
-      - Obtain permission from your OU Information Coordinator to host a web page
+   - Follow specific instructions for the type of workshop you are hosting:
+       * [[Software Carpentry|SoftwareCarpentryWebsite]]
+       * [[CodeRefinery|CodeRefineryWebsite]]
 
 4. Registration 
 
