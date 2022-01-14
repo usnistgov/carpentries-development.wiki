@@ -23,6 +23,7 @@ Timing is important -- rooms may need to be booked six months in advance. Two mo
 
    - Follow specific instructions for the type of workshop you are hosting:
        * [[Software Carpentry|SoftwareCarpentryWebsite]]
+       * [[Data Carpentry|DataCarpentryWebsite]]
        * [[CodeRefinery|CodeRefineryWebsite]]
 
 4. Registration 
