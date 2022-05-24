@@ -16,3 +16,12 @@ The following deviations from the template instructions must be made:
   **Note:** NIST templates are forthcoming and may conflict with the SoftwareCarpentry templates.
 
   Your workshop webpage should appear at `https://pages.nist.gov/YYYY-MM-DD-nist`
+* Between the information on setting up a GitHub account and the tabs for different platforms,
+  edit `_includes/install_instructions/git.html`, to include information about the NIST RoB:
+  ```html
+  <div class="alert alert-warning">
+    If, <em>after</em> this workshop, you will be using GitHub in the course of your NIST work,
+    you must comply with the <a href="https://inet.nist.gov/odi/github">NIST GitHub Rules of Behavior</a>,
+    including having a "publicly viewable nist.gov email address as part of [your] GitHub profile".
+  </div> 
+  ```
